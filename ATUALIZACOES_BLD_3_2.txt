@@ -1,0 +1,8 @@
+BLD 3.1 — atualização Side-B e regra especial do Shidou
+
+- Atualizado o retrato de Ringo Pondemizu com a imagem enviada.
+- Adicionados ao Side-B: Teru Kitsunezato, Kento Cho, Haru Hayate e Itsuki Wakatsuki.
+- Os quatro novos jogadores possuem 14 atributos, posições polivalentes e OVRs equilibrados na faixa dos demais jogadores Side-B.
+- Shidou Ryusei possui restrição absoluta à linha Forward: CA, PE ou PD.
+- A regra é aplicada no quadro tático, seleção manual, montagem automática, validação de IDs importados, PvP e substituições automáticas.
+- Banco atualizado: 107 jogadores.

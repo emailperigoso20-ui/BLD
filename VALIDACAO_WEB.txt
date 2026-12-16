@@ -1,0 +1,50 @@
+VALIDAÇÃO TÉCNICA — BLD WEB 3.1
+
+BASE
+- 107 jogadores, IDs permanentes de 001 a 107.
+- 14 atributos por jogador e OVR ponderado por função, carregados de roster-updates.js.
+- Formação e estratégia independentes.
+
+REGRAS DE POSIÇÃO
+- ATA/CA pode atuar em CA, PE e PD.
+- PON pode atuar em PE, PD e ALA E/ALA D.
+- LAT pode atuar em LE, LD e ALA E/ALA D.
+- VOL somente em VOL; MAT/MEI não é VOL.
+- ZAG somente em ZAG; GOL somente em GOL.
+- Polivalente pode atuar em qualquer posição de linha, nunca em GOL.
+- Exceção absoluta: Shidou Ryusei só pode ocupar espaços Forward (CA, PE ou PD), inclusive em PvP e substituições automáticas.
+- Fora de posição: −5 OVR individual e −3 pontos de química por titular.
+- OVR de ala usa os pesos PON. Substituições recalculam força e química da equipe.
+
+ID
+- BL3: schema, versão do banco, nome do time, formação, estratégia, 24 IDs e checksum FNV-1a.
+- BL1 e BL2 continuam aceitos para importação.
+- 24 posições: 11 titulares, 7 reservas e 6 não relacionados; 000 indica espaço vazio.
+
+MODOS E PvP
+- Draft de 3 opções por rodada, com SKIP e sem repetição das opções descartadas.
+- Sandbox com escolha livre, sem preços ou orçamento.
+- PvP local: Liga (90 min) e Copa (prorrogação até 180 min + 5 pênaltis por time).
+- Quadros táticos pré-jogo e no relatório final, com OVR efetivo e indicação de fora de posição.
+- Estratégias influenciam posse, ataque, defesa, desgaste e probabilidade de erro.
+
+TESTES EXECUTADOS
+- Sintaxe JavaScript verificada com node --check para main.js, players-data.js e roster-updates.js.
+- Testes de lógica: 107 jogadores e 14 atributos carregados; compatibilidade de ATA/PON/LAT/VOL/GOL; polivalência sem goleiro; round-trip de ID BL3 com checksum; importação retrocompatível de BL2.
+
+LIMITES
+- O PvP é simulado localmente, não é multiplayer online em tempo real.
+- Elenco e histórico são salvos no armazenamento local do navegador.
+- A simulação roda automaticamente e exibe linha do tempo e quadros táticos no relatório; não há animação quadro a quadro da partida.
+- Teste visual completo em navegador automatizado não foi concluído neste ambiente.
+
+ATUALIZAÇÃO BLD 3.1
+- Marca e título do site renomeados para BLD.
+- Marca d’água discreta de crédito: “Código desenvolvido com auxílio do ChatGPT”.
+- Draft limitado a 3 SKIPs por sessão; botão bloqueado após o terceiro uso e validação também no manipulador.
+- Sandbox não possui mecânica de SKIP, portanto permanece sem limite.
+
+ATUALIZAÇÃO DE ELENCO E IMAGENS
+- Foto de Ringo Pondemizu substituída pelo arquivo enviado.
+- Side-B recebeu Teru Kitsunezato, Kento Cho, Haru Hayate e Itsuki Wakatsuki, com 14 atributos individuais e OVRs na faixa de 63–69.
+- Banco de jogadores e dados de atributos sincronizados; IDs novos: 104–107.

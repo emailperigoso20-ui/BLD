@@ -1,0 +1,2447 @@
+[
+  {
+    "name": "Gagamaru Gin",
+    "positions": [
+      "GOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      85,
+      79,
+      77,
+      69,
+      76,
+      70,
+      71,
+      77,
+      77,
+      79,
+      78,
+      78,
+      84,
+      82
+    ]
+  },
+  {
+    "name": "Gen Fukako",
+    "positions": [
+      "GOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      66,
+      62,
+      61,
+      52,
+      58,
+      57,
+      54,
+      63,
+      58,
+      63,
+      61,
+      60,
+      66,
+      67
+    ]
+  },
+  {
+    "name": "Canali",
+    "positions": [
+      "GOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      73,
+      69,
+      68,
+      59,
+      66,
+      62,
+      63,
+      67,
+      67,
+      70,
+      70,
+      68,
+      73,
+      72
+    ]
+  },
+  {
+    "name": "Renoir",
+    "positions": [
+      "GOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      86,
+      81,
+      79,
+      67,
+      80,
+      73,
+      72,
+      80,
+      78,
+      82,
+      79,
+      80,
+      85,
+      85
+    ]
+  },
+  {
+    "name": "Agbim",
+    "positions": [
+      "GOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      65,
+      60,
+      58,
+      48,
+      56,
+      53,
+      51,
+      57,
+      56,
+      60,
+      58,
+      58,
+      63,
+      63
+    ]
+  },
+  {
+    "name": "Rookie",
+    "positions": [
+      "GOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      87,
+      85,
+      84,
+      70,
+      82,
+      77,
+      75,
+      84,
+      80,
+      87,
+      84,
+      85,
+      89,
+      89
+    ]
+  },
+  {
+    "name": "Yoichi Isagi",
+    "positions": [
+      "MAT",
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      97,
+      94,
+      94,
+      104,
+      103,
+      102,
+      91,
+      98,
+      102,
+      100,
+      101,
+      97,
+      99,
+      97
+    ]
+  },
+  {
+    "name": "Rin Itoshi",
+    "positions": [
+      "CA",
+      "PE",
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      100,
+      98,
+      91,
+      101,
+      92,
+      101,
+      86,
+      94,
+      97,
+      100,
+      95,
+      96,
+      94,
+      94
+    ]
+  },
+  {
+    "name": "Shoei Barou",
+    "positions": [
+      "CA",
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      99,
+      98,
+      90,
+      98,
+      89,
+      97,
+      85,
+      95,
+      96,
+      95,
+      92,
+      92,
+      93,
+      93
+    ]
+  },
+  {
+    "name": "Meguru Bachira",
+    "positions": [
+      "PE",
+      "PD",
+      "MAT",
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      88,
+      90,
+      85,
+      93,
+      91,
+      96,
+      81,
+      89,
+      89,
+      91,
+      93,
+      89,
+      89,
+      88
+    ]
+  },
+  {
+    "name": "Ryûsei Shidou",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      85,
+      83,
+      83,
+      89,
+      81,
+      83,
+      77,
+      91,
+      91,
+      92,
+      81,
+      83,
+      86,
+      86
+    ]
+  },
+  {
+    "name": "Hyôma Chigiri",
+    "positions": [
+      "PE",
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      97,
+      92,
+      90,
+      86,
+      82,
+      88,
+      70,
+      87,
+      88,
+      86,
+      90,
+      87,
+      88,
+      87
+    ]
+  },
+  {
+    "name": "Eita Otoya",
+    "positions": [
+      "PE",
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      85,
+      82,
+      74,
+      81,
+      74,
+      88,
+      73,
+      79,
+      80,
+      80,
+      81,
+      81,
+      80,
+      79
+    ]
+  },
+  {
+    "name": "Kenyû Yukimiya",
+    "positions": [
+      "PE",
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      88,
+      85,
+      76,
+      87,
+      77,
+      89,
+      75,
+      82,
+      83,
+      82,
+      85,
+      84,
+      82,
+      81
+    ]
+  },
+  {
+    "name": "Shûto Sendô",
+    "positions": [
+      "MAT",
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      69,
+      69,
+      69,
+      74,
+      73,
+      73,
+      64,
+      71,
+      72,
+      73,
+      75,
+      69,
+      69,
+      69
+    ]
+  },
+  {
+    "name": "Zantetsu Tsurugi",
+    "positions": [
+      "LE",
+      "LD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      95,
+      92,
+      69,
+      77,
+      68,
+      76,
+      56,
+      72,
+      70,
+      70,
+      75,
+      70,
+      70,
+      70
+    ]
+  },
+  {
+    "name": "Erik Gesner",
+    "positions": [
+      "PE",
+      "PD",
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      83,
+      81,
+      76,
+      82,
+      74,
+      80,
+      70,
+      78,
+      82,
+      79,
+      78,
+      77,
+      79,
+      77
+    ]
+  },
+  {
+    "name": "Ignacio Lara",
+    "positions": [
+      "CA",
+      "PE",
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      78,
+      74,
+      70,
+      76,
+      71,
+      77,
+      65,
+      74,
+      75,
+      75,
+      74,
+      72,
+      71,
+      74
+    ]
+  },
+  {
+    "name": "Agi",
+    "positions": [
+      "CA",
+      "MAT"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      90,
+      94,
+      91,
+      97,
+      97,
+      97,
+      85,
+      94,
+      95,
+      96,
+      96,
+      91,
+      90,
+      90
+    ]
+  },
+  {
+    "name": "Lockhart",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      81,
+      82,
+      81,
+      87,
+      80,
+      82,
+      74,
+      87,
+      92,
+      90,
+      81,
+      81,
+      81,
+      83
+    ]
+  },
+  {
+    "name": "Childs",
+    "positions": [
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      80,
+      76,
+      68,
+      74,
+      66,
+      78,
+      66,
+      72,
+      73,
+      72,
+      74,
+      72,
+      74,
+      72
+    ]
+  },
+  {
+    "name": "Leyden",
+    "positions": [
+      "PE"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      84,
+      81,
+      72,
+      79,
+      74,
+      83,
+      69,
+      77,
+      77,
+      76,
+      79,
+      77,
+      77,
+      78
+    ]
+  },
+  {
+    "name": "Innocent Onazi",
+    "positions": [
+      "CA",
+      "PE"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      84,
+      84,
+      75,
+      84,
+      77,
+      83,
+      72,
+      80,
+      82,
+      82,
+      80,
+      78,
+      80,
+      79
+    ]
+  },
+  {
+    "name": "Bello",
+    "positions": [
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      75,
+      72,
+      63,
+      72,
+      65,
+      72,
+      62,
+      69,
+      69,
+      69,
+      72,
+      69,
+      69,
+      68
+    ]
+  },
+  {
+    "name": "Yo Hiori",
+    "positions": [
+      "MC",
+      "VOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      70,
+      75,
+      80,
+      78,
+      84,
+      79,
+      80,
+      78,
+      79,
+      76,
+      83,
+      79,
+      77,
+      80
+    ]
+  },
+  {
+    "name": "Tabito Karasu",
+    "positions": [
+      "MC",
+      "VOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      84,
+      82,
+      84,
+      81,
+      89,
+      84,
+      85,
+      85,
+      83,
+      82,
+      93,
+      84,
+      83,
+      83
+    ]
+  },
+  {
+    "name": "Alexis Ness",
+    "positions": [
+      "MC"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      86,
+      90,
+      87,
+      88,
+      96,
+      96,
+      85,
+      88,
+      91,
+      91,
+      101,
+      88,
+      90,
+      90
+    ]
+  },
+  {
+    "name": "Benedict Grim",
+    "positions": [
+      "MC"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      76,
+      78,
+      75,
+      77,
+      82,
+      83,
+      73,
+      77,
+      77,
+      77,
+      85,
+      78,
+      77,
+      76
+    ]
+  },
+  {
+    "name": "Picasso",
+    "positions": [
+      "MC"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      71,
+      73,
+      68,
+      73,
+      77,
+      76,
+      69,
+      71,
+      70,
+      73,
+      82,
+      72,
+      71,
+      72
+    ]
+  },
+  {
+    "name": "Drago",
+    "positions": [
+      "VOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      73,
+      69,
+      73,
+      67,
+      73,
+      68,
+      74,
+      74,
+      71,
+      71,
+      77,
+      70,
+      71,
+      74
+    ]
+  },
+  {
+    "name": "Peron",
+    "positions": [
+      "VOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      69,
+      67,
+      69,
+      64,
+      70,
+      66,
+      71,
+      71,
+      69,
+      67,
+      75,
+      69,
+      69,
+      69
+    ]
+  },
+  {
+    "name": "Charles Chevalier",
+    "positions": [
+      "MC",
+      "MAT"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      81,
+      86,
+      80,
+      85,
+      89,
+      88,
+      81,
+      82,
+      85,
+      83,
+      94,
+      86,
+      85,
+      85
+    ]
+  },
+  {
+    "name": "Bats",
+    "positions": [
+      "VOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      79,
+      78,
+      79,
+      75,
+      82,
+      75,
+      80,
+      78,
+      80,
+      77,
+      86,
+      77,
+      78,
+      77
+    ]
+  },
+  {
+    "name": "Godwin Kuso",
+    "positions": [
+      "MC"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      75,
+      76,
+      74,
+      78,
+      82,
+      83,
+      74,
+      75,
+      78,
+      77,
+      86,
+      77,
+      80,
+      79
+    ]
+  },
+  {
+    "name": "Sadiq",
+    "positions": [
+      "MC"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      65,
+      64,
+      61,
+      67,
+      69,
+      71,
+      61,
+      65,
+      67,
+      64,
+      75,
+      66,
+      65,
+      66
+    ]
+  },
+  {
+    "name": "Umaru",
+    "positions": [
+      "MC"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      62,
+      64,
+      60,
+      62,
+      67,
+      66,
+      58,
+      62,
+      63,
+      64,
+      71,
+      62,
+      63,
+      62
+    ]
+  },
+  {
+    "name": "Niang",
+    "positions": [
+      "MC"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      73,
+      78,
+      75,
+      75,
+      80,
+      78,
+      70,
+      74,
+      74,
+      76,
+      84,
+      74,
+      75,
+      75
+    ]
+  },
+  {
+    "name": "Skelton",
+    "positions": [
+      "MC"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      76,
+      80,
+      74,
+      77,
+      83,
+      84,
+      74,
+      77,
+      78,
+      78,
+      88,
+      79,
+      79,
+      79
+    ]
+  },
+  {
+    "name": "Nijiro Nanase",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      73,
+      73,
+      73,
+      73,
+      73,
+      73,
+      73,
+      73,
+      73,
+      73,
+      73,
+      73,
+      73,
+      73
+    ]
+  },
+  {
+    "name": "Rensuke Kunigami",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85
+    ]
+  },
+  {
+    "name": "Mikage Reo",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      88,
+      88,
+      88,
+      88,
+      88,
+      88,
+      88,
+      88,
+      88,
+      88,
+      88,
+      88,
+      88,
+      88
+    ]
+  },
+  {
+    "name": "Jin Kyora",
+    "positions": [
+      "LE",
+      "LD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      80,
+      77,
+      75,
+      70,
+      68,
+      77,
+      69,
+      74,
+      72,
+      72,
+      74,
+      72,
+      72,
+      74
+    ]
+  },
+  {
+    "name": "Exum",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      77,
+      75,
+      77,
+      69,
+      70,
+      72,
+      77,
+      76,
+      78,
+      80,
+      79,
+      74,
+      75,
+      74
+    ]
+  },
+  {
+    "name": "Jingo Raichi",
+    "positions": [
+      "VOL",
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      77,
+      76,
+      78,
+      72,
+      78,
+      73,
+      76,
+      78,
+      75,
+      77,
+      80,
+      74,
+      75,
+      75
+    ]
+  },
+  {
+    "name": "Ikki Niko",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      79,
+      76,
+      78,
+      73,
+      72,
+      73,
+      77,
+      78,
+      79,
+      81,
+      80,
+      74,
+      75,
+      77
+    ]
+  },
+  {
+    "name": "Ranze Kurona",
+    "positions": [
+      "LE",
+      "LD",
+      "VOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      88,
+      85,
+      85,
+      79,
+      85,
+      82,
+      85,
+      86,
+      83,
+      81,
+      87,
+      84,
+      83,
+      82
+    ]
+  },
+  {
+    "name": "Jûbei Aryû",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      80,
+      76,
+      78,
+      69,
+      71,
+      71,
+      76,
+      77,
+      77,
+      79,
+      78,
+      74,
+      73,
+      74
+    ]
+  },
+  {
+    "name": "Oliver Aiku",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      93,
+      90,
+      93,
+      83,
+      83,
+      83,
+      92,
+      92,
+      93,
+      93,
+      94,
+      87,
+      91,
+      89
+    ]
+  },
+  {
+    "name": "Ruiz",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      74,
+      74,
+      74,
+      67,
+      68,
+      69,
+      74,
+      72,
+      76,
+      78,
+      74,
+      71,
+      73,
+      72
+    ]
+  },
+  {
+    "name": "Abdi",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      71,
+      69,
+      71,
+      63,
+      65,
+      66,
+      68,
+      71,
+      72,
+      73,
+      71,
+      68,
+      68,
+      67
+    ]
+  },
+  {
+    "name": "Gabin",
+    "positions": [
+      "LE",
+      "LD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      81,
+      78,
+      77,
+      72,
+      72,
+      76,
+      74,
+      74,
+      72,
+      74,
+      74,
+      74,
+      73,
+      73
+    ]
+  },
+  {
+    "name": "Chapa",
+    "positions": [
+      "LD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      85,
+      83,
+      78,
+      75,
+      72,
+      82,
+      76,
+      77,
+      78,
+      76,
+      78,
+      76,
+      78,
+      77
+    ]
+  },
+  {
+    "name": "Camus",
+    "positions": [
+      "LE"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      85,
+      81,
+      78,
+      73,
+      71,
+      81,
+      74,
+      76,
+      78,
+      74,
+      79,
+      76,
+      75,
+      76
+    ]
+  },
+  {
+    "name": "Delon",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      77,
+      75,
+      77,
+      70,
+      70,
+      71,
+      75,
+      76,
+      77,
+      79,
+      77,
+      73,
+      74,
+      73
+    ]
+  },
+  {
+    "name": "Hermes",
+    "positions": [
+      "LE"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      84,
+      79,
+      79,
+      74,
+      72,
+      81,
+      75,
+      75,
+      76,
+      76,
+      79,
+      76,
+      75,
+      77
+    ]
+  },
+  {
+    "name": "Ekpo",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      69,
+      68,
+      69,
+      62,
+      64,
+      63,
+      68,
+      69,
+      72,
+      72,
+      69,
+      66,
+      67,
+      67
+    ]
+  },
+  {
+    "name": "Ezekiel",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      68,
+      66,
+      68,
+      60,
+      63,
+      62,
+      66,
+      67,
+      68,
+      69,
+      68,
+      66,
+      63,
+      66
+    ]
+  },
+  {
+    "name": "Kaita",
+    "positions": [
+      "LE"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      69,
+      65,
+      63,
+      59,
+      56,
+      66,
+      60,
+      63,
+      62,
+      60,
+      63,
+      61,
+      61,
+      61
+    ]
+  },
+  {
+    "name": "Momodu",
+    "positions": [
+      "LD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      69,
+      67,
+      66,
+      62,
+      59,
+      68,
+      62,
+      64,
+      63,
+      63,
+      66,
+      63,
+      62,
+      64
+    ]
+  },
+  {
+    "name": "Obabona",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      76,
+      76,
+      78,
+      70,
+      73,
+      71,
+      76,
+      77,
+      79,
+      80,
+      78,
+      73,
+      74,
+      75
+    ]
+  },
+  {
+    "name": "Busby",
+    "positions": [
+      "LE",
+      "LD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      80,
+      79,
+      76,
+      72,
+      69,
+      76,
+      72,
+      71,
+      74,
+      72,
+      74,
+      74,
+      73,
+      74
+    ]
+  },
+  {
+    "name": "Damon",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      76,
+      75,
+      78,
+      69,
+      73,
+      71,
+      76,
+      78,
+      78,
+      79,
+      79,
+      74,
+      73,
+      75
+    ]
+  },
+  {
+    "name": "Goodman",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      85,
+      83,
+      83,
+      76,
+      79,
+      78,
+      81,
+      83,
+      84,
+      87,
+      84,
+      82,
+      82,
+      81
+    ]
+  },
+  {
+    "name": "Swift",
+    "positions": [
+      "LD",
+      "LE"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      82,
+      80,
+      77,
+      72,
+      71,
+      78,
+      75,
+      76,
+      76,
+      75,
+      77,
+      76,
+      73,
+      74
+    ]
+  },
+  {
+    "name": "Young",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      79,
+      79,
+      80,
+      70,
+      74,
+      74,
+      78,
+      79,
+      80,
+      82,
+      80,
+      76,
+      76,
+      75
+    ]
+  },
+  {
+    "name": "Arthur",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      80,
+      78,
+      81,
+      71,
+      74,
+      73,
+      79,
+      79,
+      82,
+      84,
+      82,
+      78,
+      79,
+      77
+    ]
+  },
+  {
+    "name": "Teddy Knight",
+    "positions": [
+      "PE",
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      123,
+      114,
+      103,
+      114,
+      106,
+      119,
+      100,
+      108,
+      109,
+      109,
+      116,
+      110,
+      109,
+      113
+    ]
+  },
+  {
+    "name": "Michael Kaiser",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      141,
+      134,
+      134,
+      146,
+      134,
+      136,
+      128,
+      146,
+      147,
+      150,
+      135,
+      137,
+      136,
+      135
+    ]
+  },
+  {
+    "name": "Sae Itoshi",
+    "positions": [
+      "MC",
+      "MAT"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      130,
+      137,
+      132,
+      134,
+      144,
+      141,
+      128,
+      134,
+      140,
+      138,
+      153,
+      136,
+      134,
+      136
+    ]
+  },
+  {
+    "name": "Vivian Hugo",
+    "positions": [
+      "MC",
+      "VOL"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      142,
+      134,
+      139,
+      135,
+      146,
+      143,
+      143,
+      140,
+      138,
+      139,
+      155,
+      139,
+      138,
+      140
+    ]
+  },
+  {
+    "name": "Don Lorenzo",
+    "positions": [
+      "ZAG"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      144,
+      134,
+      138,
+      126,
+      129,
+      125,
+      132,
+      135,
+      140,
+      141,
+      136,
+      129,
+      131,
+      133
+    ]
+  },
+  {
+    "name": "Noël Noa",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      387,
+      386,
+      371,
+      420,
+      377,
+      376,
+      349,
+      408,
+      421,
+      415,
+      379,
+      398,
+      391,
+      385
+    ]
+  },
+  {
+    "name": "Adam Blake",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      297,
+      297,
+      296,
+      321,
+      287,
+      293,
+      266,
+      314,
+      321,
+      322,
+      291,
+      304,
+      295,
+      302
+    ]
+  },
+  {
+    "name": "Dada Silva",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      309,
+      301,
+      302,
+      326,
+      294,
+      297,
+      270,
+      322,
+      323,
+      328,
+      295,
+      311,
+      306,
+      302
+    ]
+  },
+  {
+    "name": "Julian Loki",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      233,
+      220,
+      225,
+      245,
+      219,
+      221,
+      209,
+      242,
+      247,
+      254,
+      222,
+      231,
+      230,
+      228
+    ]
+  },
+  {
+    "name": "Pablo Cabaços",
+    "positions": [
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      336,
+      321,
+      285,
+      325,
+      293,
+      333,
+      277,
+      301,
+      312,
+      298,
+      321,
+      312,
+      311,
+      314
+    ]
+  },
+  {
+    "name": "Leonardo Luna",
+    "positions": [
+      "PE"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      347,
+      339,
+      299,
+      332,
+      299,
+      343,
+      289,
+      319,
+      317,
+      312,
+      324,
+      320,
+      315,
+      326
+    ]
+  },
+  {
+    "name": "Lavinho",
+    "positions": [
+      "PE",
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      401,
+      393,
+      352,
+      383,
+      351,
+      403,
+      342,
+      370,
+      371,
+      375,
+      389,
+      375,
+      378,
+      380
+    ]
+  },
+  {
+    "name": "Chris Prince",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      376,
+      377,
+      376,
+      411,
+      363,
+      379,
+      342,
+      399,
+      404,
+      403,
+      375,
+      379,
+      379,
+      373
+    ]
+  },
+  {
+    "name": "Marc Snuffy",
+    "positions": [
+      "CA",
+      "MAT"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      367,
+      387,
+      331,
+      430,
+      382,
+      415,
+      324,
+      324,
+      389,
+      401,
+      396,
+      383,
+      372,
+      373
+    ]
+  },
+  {
+    "name": "Bunny Iglesias",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      198,
+      194,
+      188,
+      213,
+      188,
+      193,
+      177,
+      201,
+      208,
+      215,
+      188,
+      196,
+      194,
+      195
+    ]
+  },
+  {
+    "name": "Seishiro Nagi",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      75,
+      73,
+      73,
+      80,
+      72,
+      73,
+      68,
+      79,
+      81,
+      81,
+      73,
+      75,
+      74,
+      75
+    ]
+  },
+  {
+    "name": "Haneru Shindo",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      70,
+      67,
+      69,
+      74,
+      67,
+      67,
+      62,
+      72,
+      74,
+      74,
+      68,
+      70,
+      69,
+      68
+    ]
+  },
+  {
+    "name": "Ryousuke Kira",
+    "positions": [
+      "CA"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      60,
+      58,
+      60,
+      65,
+      57,
+      58,
+      55,
+      64,
+      64,
+      66,
+      58,
+      60,
+      61,
+      60
+    ]
+  },
+  {
+    "name": "Hazime Nishioka",
+    "positions": [
+      "PE",
+      "PD"
+    ],
+    "anyPosition": false,
+    "attributes": [
+      71,
+      68,
+      62,
+      69,
+      61,
+      71,
+      59,
+      66,
+      66,
+      65,
+      67,
+      65,
+      66,
+      66
+    ]
+  },
+  {
+    "name": "Shigeo Mizuki",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60
+    ]
+  },
+  {
+    "name": "Ringo Pondemizu",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      56,
+      56,
+      56,
+      56,
+      56,
+      56,
+      56,
+      56,
+      56,
+      56,
+      56,
+      56,
+      56,
+      56
+    ]
+  },
+  {
+    "name": "Reiji Hiiragi",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ]
+  },
+  {
+    "name": "Ryo Nameoka",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54,
+      54
+    ]
+  },
+  {
+    "name": "Aiki Himizu",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76
+    ]
+  },
+  {
+    "name": "Keisuke Wanima",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      58,
+      58,
+      58,
+      58,
+      58,
+      58,
+      58,
+      58,
+      58,
+      58,
+      58,
+      58,
+      58,
+      58
+    ]
+  },
+  {
+    "name": "Junichi Wanima",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      71,
+      71,
+      71,
+      71,
+      71,
+      71,
+      71,
+      71,
+      71,
+      71,
+      71,
+      71,
+      71,
+      71
+    ]
+  },
+  {
+    "name": "Hibiki Okawa",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      63,
+      63,
+      63,
+      63,
+      63,
+      63,
+      63,
+      63,
+      63,
+      63,
+      63,
+      63,
+      63,
+      63
+    ]
+  },
+  {
+    "name": "Gurimu Igarashi",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74
+    ]
+  },
+  {
+    "name": "Kyohei Shiguma",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65
+    ]
+  },
+  {
+    "name": "Yukio Ishikari",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      68,
+      68,
+      68,
+      68,
+      68,
+      68,
+      68,
+      68,
+      68,
+      68,
+      68,
+      68,
+      68,
+      68
+    ]
+  },
+  {
+    "name": "Kairu Saramada",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      62,
+      62,
+      62,
+      62,
+      62,
+      62,
+      62,
+      62,
+      62,
+      62,
+      62,
+      62,
+      62,
+      62
+    ]
+  },
+  {
+    "name": "Aoshi Tokimitsu",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76
+    ]
+  },
+  {
+    "name": "Asahi Naruhaya",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ]
+  },
+  {
+    "name": "Wataru Kuon",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      66,
+      66,
+      66,
+      66,
+      66,
+      66,
+      66,
+      66,
+      66,
+      66,
+      66,
+      66,
+      66,
+      66
+    ]
+  },
+  {
+    "name": "Teppei Neru",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      72,
+      72,
+      72,
+      72,
+      72,
+      72,
+      72,
+      72,
+      72,
+      72,
+      72,
+      72,
+      72,
+      72
+    ]
+  },
+  {
+    "name": "Kazuma Nio",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74
+    ]
+  },
+  {
+    "name": "Miroku Darai",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70
+    ]
+  },
+  {
+    "name": "Teru Kitsunezato",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      68,
+      66,
+      67,
+      65,
+      70,
+      69,
+      63,
+      66,
+      67,
+      65,
+      72,
+      68,
+      65,
+      66
+    ]
+  },
+  {
+    "name": "Kento Cho",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      62,
+      61,
+      66,
+      58,
+      64,
+      60,
+      69,
+      68,
+      67,
+      66,
+      65,
+      62,
+      61,
+      62
+    ]
+  },
+  {
+    "name": "Haru Hayate",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      76,
+      74,
+      70,
+      72,
+      65,
+      73,
+      55,
+      68,
+      67,
+      66,
+      69,
+      68,
+      67,
+      67
+    ]
+  },
+  {
+    "name": "Itsuki Wakatsuki",
+    "positions": [],
+    "anyPosition": true,
+    "attributes": [
+      65,
+      64,
+      68,
+      67,
+      66,
+      65,
+      64,
+      68,
+      66,
+      67,
+      65,
+      64,
+      64,
+      65
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+TESTES EXECUTADOS — BLD 3.1
+
+1. Banco de dados
+- 107 jogadores carregados.
+- 14 atributos carregados por jogador.
+- Posições MC, MAT, VOL, ATA, PE, PD, LE, LD, ZAG e GOL mantidas separadas.
+
+2. Compatibilidade posicional
+- ATA/CA em PE/PD: permitido.
+- PON em PE/PD e ALA E/ALA D: permitido.
+- LAT em LE/LD e ALA E/ALA D: permitido.
+- PON em LE/LD: proibido.
+- VOL em MAT: proibido.
+- MAT em VOL: proibido.
+- MC em MAT sem alternativa cadastrada: proibido.
+- GOL em linha: proibido.
+- Polivalente em linha: permitido.
+- Polivalente no gol: proibido.
+
+3. Penalidades
+- OVR efetivo fora de posição: −5 pontos.
+- Química fora de posição: −3 pontos por titular.
+- A posição ALA usa os pesos PON.
+- A força e a química são recalculadas após substituições no PvP.
+
+4. IDs
+- BL3 gerado e importado com round-trip correto.
+- Checksum inválido é rejeitado.
+- BL1 e BL2 antigos continuam importáveis.
+- Payload contém schema, versão do banco, nome do time, formação, estratégia e 24 IDs.
+
+5. PvP
+- Simulação Liga de 90 minutos executada com sucesso em teste local.
+- Quadro tático pós-partida renderizado com os dados finais.
+
+6. Sintaxe
+- node --check executado em main.js, players-data.js e roster-updates.js.

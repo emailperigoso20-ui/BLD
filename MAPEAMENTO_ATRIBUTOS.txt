@@ -1,0 +1,9 @@
+BANCO ATUALIZADO — BLD 3.1
+Ordem dos atributos: VEL, ACE, STA, FIN, PAS, DRI, DEF, FOR, SAT, CAB, INT, ELA, REF e DEG.
+Fonte dos atributos: roster-updates.json e roster-updates.js.
+Fonte das posições exatas: Blue_Lock_Draft_Base_de_Jogadores.xlsx.
+
+Os IDs são permanentes e continuam em ordem alfabética (001–107). As posições cadastradas preservam MC, MAT, VOL, ATA, PE, PD, LE, LD, ZAG e GOL separadamente, incluindo alternativas.
+O OVR é calculado por função com os pesos do quadro PvP. MC/MAT usam pesos MEI; PE/PD e alas usam PON; LE/LD usam LAT.
+
+Os dados de atributo são valores de gameplay definidos para este projeto; não são estatísticas oficiais do mangá/anime ou de jogadores reais.

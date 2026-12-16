@@ -1,0 +1,49 @@
+BLD — WEB 3.1 (POSIÇÕES + ID BL3 + PvP)
+
+MUDANÇAS DESTA VERSÃO
+- Removido o sistema de valores: não há preços, moedas, orçamento ou saldo.
+- O menu de montagem do elenco tem duas opções: Draft tradicional e Sandbox.
+- Draft: três opções aleatórias por rodada; escolha uma ou use até 3 SKIPs no Draft para descartar rodadas e sortear outras opções. Jogadores apresentados não voltam ao sorteio. Máximo de 24 atletas.
+- Sandbox: seleção livre dos jogadores no catálogo, sem rodadas e sem restrição financeira. Máximo de 24 atletas.
+- Quadro tático: formação numérica escolhida separadamente da estratégia de jogo.
+- Estratégias: Tiki-Taka, Gegenpressing, Retranca, Esticada, Chuveirinho e Equilibrado.
+- IDs BL3 incluem versão do esquema, versão do banco, nome do time, formação, estratégia, 24 posições e checksum. IDs BL1 e BL2 antigos continuam aceitos; BL1 é importado com estratégia Equilibrado.
+
+BANCO E QUADRO TÁTICO
+- 107 jogadores, com 14 atributos: VEL, ACE, STA, FIN, PAS, DRI, DEF, FOR, SAT, CAB, INT, ELA, REF e DEG.
+- OVR calculado pela média ponderada dos atributos conforme a função ocupada. Alas usam os pesos de ponta.
+- Regras de compatibilidade: ATA pode atuar em ATA/PE/PD; pontas e laterais podem atuar como alas; VOL e MAT são distintos; polivalentes atuam em qualquer posição de linha, nunca no gol; goleiros não atuam na linha.
+- Fora de posição: −5 OVR individual e −3 pontos de química por jogador titular fora da função. A penalidade também é recalculada quando há substituições no PvP.
+- Quadro tático com 11 titulares, 7 reservas e 6 não relacionados.
+- Seis formações numéricas: 4-3-3, 4-4-2, 4-2-3-1, 3-5-2, 3-4-3 e 5-3-2.
+- IDs permanentes 001–107 e 000 para espaço vazio. O ID BL3 possui checksum; BL1 e BL2 antigos seguem importáveis.
+
+COMO AS ESTRATÉGIAS AFETAM A SIMULAÇÃO PvP
+- Tiki-Taka: aumenta a tendência de posse e reduz o volume de finalizações; erros deixam o time mais exposto a ataques rivais.
+- Gegenpressing: eleva o volume ofensivo, expõe a defesa e aumenta o desgaste.
+- Retranca: reduz bastante o volume ofensivo, fortalece a defesa e cede posse; erros deixam o time vulnerável.
+- Esticada: favorece ataques rápidos e jogadores velozes, com maior desgaste.
+- Chuveirinho: favorece jogadores com cabeceio e jogo aéreo.
+- Equilibrado: não aplica modificadores especiais.
+
+PvP continua com Liga (90 min) e Copa (prorrogação até 180 min e cinco cobranças por equipe em caso de empate). A simulação inclui gols, assistências, defesas, posse, química, substituições, notas, Fluxo e Man of the Match.
+
+COMO ABRIR NO WINDOWS
+1. Extraia o ZIP completo.
+2. Abra a pasta BlueLockDraft_Web.
+3. Dê dois cliques em index.html ou use INICIAR_NO_WINDOWS.bat.
+4. O banco, imagens e telas centrais estão incluídos no pacote.
+
+LIMITES
+- PvP por IDs e simulação local no mesmo navegador/dispositivo; ainda não há sala online em tempo real, login ou matchmaking.
+- As estratégias são modificadores de simulação do protótipo, não uma engine tática de futebol completa.
+- Elencos e histórico ficam no armazenamento local do navegador.
+
+COMPARTILHAMENTO
+- O site é local: copie o ID BL3 ou o texto da escalação para enviar a outra pessoa. O outro jogador cola o ID no PvP. Não existe servidor/sala online.
+- O nome do time fica dentro do ID. Técnico e capitão não são codificados porque não existem campos correspondentes no cadastro atual.
+
+IDENTIDADE E CRÉDITO
+- Nome do site: BLD.
+- Marca d’água discreta: “Código desenvolvido com auxílio do ChatGPT”.
+- No Draft, o limite é de 3 SKIPs por montagem. O Sandbox não utiliza SKIPs e não tem esse limite.
